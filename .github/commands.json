@@ -124,7 +124,7 @@
 			"guqing-bot"
 		],
 		"action": "updateLabels",
-		"addLabel": "~needs more info"
+		"addLabel": "needsMoreInformation"
 	},
 	{
 		"type": "comment",
